@@ -1,6 +1,6 @@
 # SEM-PEMFC-LLM Visualization Platform
 
-**Research Edition V1.0.0 · 研究专用版 V1.0.0**
+**Research Edition V1.0.2 · 研究专用版 V1.0.2**
 
 SEM-PEMFC-LLM is an LLM-assisted visualization platform for proton exchange membrane fuel cell steady-state electrochemical modeling. It integrates candidate-model generation, ICCO parameter identification, structure–parameter joint evaluation, confidence assessment, result interpretation, model recommendation, and reusable code export.
 
@@ -67,8 +67,8 @@ Download the latest Windows installer from:
 Recommended files:
 
 ```text
-SEM_PEMFC_LLM_Research_Edition_Setup_V1.0.0.exe
-SHA256SUMS_V1.0.0.txt
+SEM_PEMFC_LLM_Research_Edition_Setup_V1.0.2.exe
+SHA256SUMS_V1.0.2.txt
 ```
 
 下载后，建议使用`SHA256SUMS_V1.0.0.txt`核对安装程序的SHA-256摘要。
@@ -333,7 +333,28 @@ Research Edition V1.0.0, 2026.
 Current release:
 
 ```text
-V1.0.0
+V1.0.2
 ```
 
+## Release History / 版本记录
+
+### V1.0.2
+
+- Improved bilingual parameter-identification tables.
+- Added model-specific English parameter meanings.
+- Fixed pointwise-interpretation CSV export.
+- Fixed complete-model-pool CSV export.
+- Improved bilingual export-quality checks.
+
+中文更新：
+
+- 完善中英文参数辨识结果表；
+- 根据不同模型表达式显示对应参数含义；
+- 修复逐点解释CSV导出；
+- 修复完整模型池CSV导出；
+- 完善中英文导出质量检查；
+
+
 Copyright © 2026 Shiyu Huang. All rights reserved.
+
+
